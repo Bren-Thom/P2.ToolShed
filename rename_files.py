@@ -25,6 +25,6 @@ for i, filename in enumerate(files, start=1):
   new_path = os.path.join(folder_path, new_name)
 
   os.rename(old_path, new_path)
-  print(f"✅ Renamed: {filename} → {new_name}")
+  print(f" Renamed: {filename} → {new_name}")
 
-print("\n🎉 All files renamed successfully!")
+print("\n All files renamed successfully!")
